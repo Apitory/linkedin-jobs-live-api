@@ -99,7 +99,7 @@ Pay per result: **$1.00 per 1,000 delivered jobs** ($0.001 per job record), plus
 
 **[LinkedIn Jobs — Live API (No Silent Empty Results) — Apify Store](https://apify.com/apitory/linkedin-jobs-live-api)**
 
-Support: apitoryhq@gmail.com.
+Support: support@apitory.com.
 
 ---
 
